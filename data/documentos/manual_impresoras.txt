@@ -1,0 +1,21 @@
+Manual técnico ANDAV TI - Problemas de impresión
+
+Síntomas comunes:
+- Impresora aparece sin conexión.
+- Documento queda en cola.
+- Usuario no puede imprimir desde Windows.
+- Error de controlador o driver.
+
+Procedimiento:
+1. Verificar conexión de red de la impresora.
+2. Confirmar que el equipo del usuario esté en la misma red.
+3. Reiniciar cola de impresión.
+4. Eliminar trabajos pendientes.
+5. Reinstalar controlador oficial.
+6. Probar impresión de página de prueba.
+
+Comando útil en Windows:
+- services.msc > Cola de impresión > Reiniciar.
+
+Escalamiento:
+Si la impresora no responde a ping o no aparece en red, escalar a infraestructura.

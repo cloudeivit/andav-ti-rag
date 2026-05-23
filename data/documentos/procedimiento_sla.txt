@@ -1,0 +1,17 @@
+Procedimiento interno ANDAV TI - Priorización SLA
+
+Prioridad Alta:
+- Usuarios sin acceso total a sistemas críticos.
+- Caída de red, VPN masiva o sistema corporativo principal.
+- Tiempo objetivo de primera respuesta: 30 minutos.
+
+Prioridad Media:
+- Problemas que afectan a un usuario o equipo, pero existe alternativa temporal.
+- Tiempo objetivo de primera respuesta: 2 horas.
+
+Prioridad Baja:
+- Consultas, solicitudes menores o mejoras no urgentes.
+- Tiempo objetivo de primera respuesta: 8 horas.
+
+Regla de escalamiento:
+Si el agente nivel 1 no logra resolver el ticket con la base de conocimiento en dos intentos, debe escalar el caso a nivel 2 con diagnóstico inicial y pasos realizados.

@@ -1,0 +1,21 @@
+id,categoria,descripcion,solucion,prioridad
+ITM-1,VPN,Usuario no puede conectarse a VPN corporativa,Reinicio MFA y actualización cliente VPN,Alta
+ITM-2,Correo,Outlook no sincroniza correos,Limpieza de caché y recreación perfil Outlook,Media
+ITM-3,Impresora,Impresora de oficina no imprime,Reinicio spooler y reinstalación driver,Baja
+ITM-4,WiFi,Usuario pierde conexión WiFi constantemente,Actualización drivers de red y reinicio AP,Media
+ITM-5,Accesos,Usuario olvidó contraseña corporativa,Reset de contraseña desde Active Directory,Alta
+ITM-6,SLA,Incidencia crítica fuera de SLA,Escalamiento inmediato a soporte nivel 2,Alta
+ITM-7,VPN,Error de autenticación VPN por MFA,Reconfiguración token MFA y validación credenciales,Alta
+ITM-8,Correo,No llegan correos externos,Validación reglas anti-spam y DNS MX,Alta
+ITM-9,Sistema,Usuario no puede ingresar al ERP,Desbloqueo cuenta y reinicio servicio autenticación,Alta
+ITM-10,Redes,Lentitud de red en sucursal,Diagnóstico tráfico y reinicio switch principal,Media
+ITM-11,Hardware,Notebook no enciende,Diagnóstico fuente poder y reemplazo batería,Alta
+ITM-12,Impresora,Error de cola impresión atascada,Limpieza cola y reinicio servicio impresión,Baja
+ITM-13,WiFi,Sin acceso a internet vía WiFi,Reconfiguración DHCP y DNS,Media
+ITM-14,Seguridad,Intentos fallidos de login detectados,Bloqueo preventivo y cambio credenciales,Alta
+ITM-15,Correo,Adjuntos Outlook no abren,Reparación Office y validación antivirus,Media
+ITM-16,VPN,VPN se desconecta automáticamente,Ajuste timeout sesión VPN,Media
+ITM-17,Sistema,Aplicación interna presenta error 500,Reinicio servidor aplicación y revisión logs,Alta
+ITM-18,BaseDatos,Consulta SQL extremadamente lenta,Optimización índices y ejecución estadísticas,Alta
+ITM-19,Accesos,Usuario sin permisos carpeta compartida,Asignación permisos NTFS y reinicio sesión,Baja
+ITM-20,Hardware,Monitor no detecta señal,Cambio cable HDMI y actualización drivers gráficos,Baja

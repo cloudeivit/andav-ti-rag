@@ -1,0 +1,21 @@
+Manual técnico ANDAV TI - Problemas de VPN
+
+Síntomas comunes:
+- Usuario no puede conectarse a VPN corporativa.
+- Error de credenciales inválidas.
+- Error de tiempo de espera.
+- VPN conecta pero no accede a recursos internos.
+
+Procedimiento de diagnóstico:
+1. Confirmar conexión a internet del usuario.
+2. Validar que las credenciales estén activas en el directorio corporativo.
+3. Verificar que el cliente VPN esté actualizado.
+4. Reiniciar el servicio VPN.
+5. Revisar si existe bloqueo por MFA o contraseña expirada.
+6. Si el problema persiste, escalar a soporte nivel 2 de redes.
+
+Solución recomendada:
+- Restablecer contraseña si está expirada.
+- Actualizar cliente VPN.
+- Limpiar caché de credenciales.
+- Validar permisos del grupo VPN.
