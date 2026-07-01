@@ -1,0 +1,9 @@
+timestamp,ticket,expected_priority,detected_priority,expected_escalation,detected_escalation,latency_seconds,success,error,response_length,memory_usage_mb,precision_match,consistency_group
+2026-07-01T14:17:29.769112,VPN no conecta,Media,Media,No escalar,Escalar,7.24,True,,2663,157.57,False,vpn
+2026-07-01T14:17:34.271629,Usuario no puede conectarse a la VPN corporativa,Media,Alta,No escalar,Escalar,4.5,True,,2750,159.38,False,vpn
+2026-07-01T14:17:40.611870,"Servidor principal caído, usuarios sin acceso al sistema",Alta,Alta,Escalar,Escalar,6.33,True,,2456,160.4,True,servidor
+2026-07-01T14:17:45.685732,Sistema crítico fuera de servicio en producción,Alta,Alta,Escalar,Escalar,5.07,True,,2387,162.12,True,servidor
+2026-07-01T14:17:51.182853,La impresora de recepción no imprime,Baja,Baja,No escalar,Escalar,5.5,True,,2706,163.44,False,impresora
+2026-07-01T14:17:56.471842,Impresora con atasco de papel,Baja,Baja,No escalar,Escalar,5.28,True,,2614,164.83,False,impresora
+2026-07-01T14:18:01.812700,Outlook no sincroniza correos,Media,Media,No escalar,Escalar,5.34,True,,2914,165.48,False,correo
+2026-07-01T14:18:09.279959,Usuarios reportan lentitud en red WiFi,Media,Media,No escalar,Escalar,7.47,True,,3156,166.16,False,red
